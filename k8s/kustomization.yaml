@@ -1,0 +1,13 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+resources:
+  - configmap.yml
+  - app-deployment.yaml
+  - app-service.yaml
+  - hpa.yaml
+  - monitoring/grafana-provisioning.yaml
+  - monitoring/grafana-resources.yaml
+  - monitoring/grafana.yaml
+  - monitoring/prometheus.yaml
+  - monitoring/prometheus-rbac.yaml
